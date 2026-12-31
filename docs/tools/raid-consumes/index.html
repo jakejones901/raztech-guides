@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Raid night shopping list | WoW Forever</title>
+<meta name="description" content="Free WoW Forever raid consumables calculator. Pick a raid and spec to get the flasks, elixirs, food and potions to bring, how many, and what they cost.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Source+Sans+3:wght@400;500;600;700&display=swap">
+<style>:root{color-scheme:dark;--bg:#171413;--up:#221d1a;--line:#43372c;--edge:#62503d;--ink:#f3ebdf;--soft:#b8ab9d;--ice:#d4b578;--c:#d4b578;--foil:linear-gradient(#ecd6a5 15%,#c09a55 62%,#d9b979)}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.gear a:hover,.farm a:hover,.keep a:hover{color:var(--ice)}a{color:inherit;text-underline-offset:3px}:focus-visible{outline:3px solid var(--ice);outline-offset:3px}
+h1,h2{font-family:Cinzel,Georgia,serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,60px);line-height:1.12;text-transform:uppercase}h1 span{display:block;background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}h2{font-size:28px;line-height:1.2}[hidden]{display:none!important}
+.wrap,.hero .in,.foot{padding-inline:max(20px,calc((100vw - 1240px)/2))}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;background:var(--ice);color:#171413;font-weight:700;letter-spacing:.02em;text-decoration:none;border-radius:4px;flex:none}.btn:hover{background:#ecd6a5}
+.hero{position:relative;background:#121110;border-bottom:1px solid var(--line);overflow:hidden}.hero .pic{position:absolute;inset:0 0 0 auto;width:min(62%,900px);background-size:cover;background-position:50% 35%;filter:sepia(.45) saturate(.75) brightness(.92);-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+.hero .in{position:relative;min-height:400px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px;padding-block:40px}
+.hero h1{max-width:15ch}.hero p{margin:0;max-width:46ch;font-size:18px;text-shadow:0 1px 6px #121110}
+.build .in{min-height:320px}.crumb{font-size:16px!important}
+.chips{display:flex;flex-wrap:wrap;gap:8px;max-width:560px}.chips a{min-height:44px;display:inline-flex;align-items:center;padding:4px 16px;background:#171413e6;border:1px solid var(--c);color:var(--c);font-weight:600;text-decoration:none;border-radius:4px}.chips a:hover{background:var(--c);color:#171413}
+.wrap{padding-block:12px 56px}.wrap section{margin-top:40px}.sub,.src{color:var(--soft);margin:6px 0 14px;max-width:70ch}
+.cls h2{border-left:4px solid var(--c);padding-left:12px}.cards{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:16px;margin-top:14px}
+.card{text-decoration:none;background:var(--up);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:block}.card:hover{border-color:var(--ice)}.card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;filter:sepia(.35) saturate(.8)}.card b{display:block;padding:10px 14px 12px;font-weight:600;font-size:18px}.card:hover b{color:var(--ice)}
+.join,.lock{background:#2a221b;border:1px solid var(--edge);border-radius:6px;padding:28px}.join{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}.join div{flex:1 1 320px}.join p,.lock p{margin:10px 0 0;max-width:62ch}.lock p:last-child{margin-top:18px}
+.farm{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}.farm li{display:grid;grid-template-columns:260px 1fr;gap:4px 20px;padding:12px 0;border-bottom:1px solid var(--line)}.farm p{margin:0}.farm b{display:block;font-size:18px}.farm span{color:var(--soft)}
+.hd{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}.fac{display:flex}.fac button{min-height:44px;padding:6px 16px;font:600 16px "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:none;border:1px solid var(--line);cursor:pointer}.fac button+button{border-left:0}.fac [aria-pressed=true]{background:var(--ice);color:var(--bg)}
+.gear{width:100%;border-collapse:collapse;margin-top:14px}.gear th,.gear td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid var(--line)}.gear thead th{color:var(--soft);font-weight:500}.gear tbody th{color:var(--ice);font-weight:600;white-space:nowrap}.gear .it{font-weight:600;font-size:18px}.gear .it i{display:block;font:500 15px "Source Sans 3",system-ui,sans-serif;color:var(--soft)}.gear .wh b{font-weight:500}.gear .wh{color:var(--soft)}.gear .wh b{color:var(--ink)}.gear .dr{white-space:nowrap}
+.keep{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px 28px}.keep a{font-weight:600}.keep span{display:block;color:var(--soft)}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px 24px;margin-top:18px}.slots span{display:flex;align-items:center;gap:12px}.slots em{flex:1;height:12px;background:#5a4932;border-radius:2px}
+.perks{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}.perks b{display:block;font-size:20px}.todo{border:1px dashed var(--ice);padding:12px 16px}
+.foot{border-top:1px solid var(--line);padding-block:20px 32px;color:var(--soft);display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between}.foot p{margin:0}
+@media(max-width:700px){.hero .pic{width:100%;opacity:.5;-webkit-mask-image:none;mask-image:none}.hero .in{min-height:300px}.build .pic{opacity:.45}.farm li{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr;gap:12px}.card b{font-size:16px;padding:8px 10px 10px}
+.gear thead{display:none}.gear tr{display:grid;grid-template-columns:86px 1fr;padding:12px 0;border-bottom:1px solid var(--line)}.gear th,.gear td{border:0;padding:0 10px 0 0}.gear .wh,.gear .dr{grid-column:2}.gear .dr:not(:empty)::before{content:"Drop rate: ";color:var(--soft)}.join,.lock{padding:22px 18px}}
+.site{position:sticky;top:0;z-index:9;display:flex;align-items:center;gap:28px;padding:10px max(20px,calc((100vw - 1240px)/2));background:#171413f5;border-bottom:1px solid #62503d;color:#f3ebdf;font:17px/1.55 Cinzel,Georgia,serif}
+.site,.site *{box-sizing:border-box;min-width:0}.site>*{flex:none}
+.site a{text-decoration:none;color:inherit}
+.site .site-logo{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px;line-height:1.15;white-space:nowrap}.site-logo svg{display:block;height:42px;width:auto;flex:none}.site-logo i{font-style:normal}
+.site nav{display:flex;gap:24px;margin-left:auto}.site nav a{padding:9px 0 7px;border-bottom:2px solid transparent;white-space:nowrap}.site nav a:hover{color:#d4b578}.site nav [aria-current]{color:#d4b578;border-color:#d4b578}
+.site .site-join{display:inline-flex;align-items:center;min-height:44px;padding:6px 18px;background:#d4b578;color:#171413;font:700 16px/1.55 "Source Sans 3",system-ui,sans-serif;border-radius:4px;white-space:nowrap}.site .site-join:hover{background:#ecd6a5}
+.site-btn{display:none;width:44px;height:44px;padding:9px;margin:0;color:#f3ebdf;background:none;border:1px solid #62503d;border-radius:4px;cursor:pointer}.site-btn svg{display:block;width:100%;height:100%}
+@media(max-width:1400px){.site{gap:12px}.site .site-join{margin-left:auto}.site-btn{display:block}.site nav{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;gap:0;margin:0;padding:6px 20px 14px;background:#171413;border-bottom:1px solid #62503d;box-shadow:0 18px 30px #0009}.site nav.open{display:flex}.site nav a{padding:12px 0;font-size:18px;border-bottom:1px solid #43372c}.site nav a:last-child{border:0}}
+@media(max-width:480px){.site .site-logo{font-size:17px;gap:10px}.site-logo i{display:block}}
+@media(max-width:360px){.site{gap:8px;padding-inline:14px}.site .site-join{padding-inline:12px}}
+</style><link rel="stylesheet" href="/tools/tools.css"></head><body>
+<header class="site"><a class="site-logo" href="https://raztech.online/" aria-label="RazTech Renegades home"><svg viewBox="80 60 580 770" fill="#fff" aria-hidden="true"><path fill-rule="evenodd" d="M370 72Q400 78 465 150C500 215 520 300 566 398L428 556 516 392Q505 355 370 222 235 355 224 392L320 556 176 398C222 300 240 215 278 150Q340 78 370 72Z"/><path d="M268 344 354 388 316 420Q284 408 268 344ZM474 344 388 388 426 420Q458 408 474 344ZM192 460 240 512 176 546Q156 566 164 600L196 738 92 576ZM550 460 502 512 566 546Q586 566 578 600L546 738 648 576Z"/><path fill-rule="evenodd" d="M180 564H562L502 816H242ZM322 640 278 690 322 742 330 715 308 690 332 662ZM382 612 334 762 354 768 402 618ZM418 640 462 690 418 742 408 715 432 690 408 662Z"/></svg><span>RazTech <i>Renegades</i></span></a><nav id="site-menu" aria-label="Main" onclick="this.classList.remove('open');this.nextElementSibling.nextElementSibling.setAttribute('aria-expanded',false)"><a href="https://guides.raztech.online/">Class gear</a><a href="https://guides.raztech.online/leveling/">Leveling</a><a href="https://guides.raztech.online/professions/">Professions</a><a href="https://guides.raztech.online/dungeons/">Dungeons</a><a href="https://guides.raztech.online/raids/">Raids</a><a href="https://guides.raztech.online/tools/" aria-current="page">Tools</a><a href="https://raztech.online/#community">Community</a><a href="https://raztech.online/#labs">RazTech Labs</a></nav><a class="site-join" href="https://guides.raztech.online/join/">Join free</a><button type="button" class="site-btn" aria-label="Menu" aria-controls="site-menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('site-menu').classList.toggle('open'))"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg></button></header><main><div class="wrap"><div class="thead"><p class="crumb"><a href="/tools/">All tools</a></p><h1>Raid night <span>shopping list</span></h1><p>Pick your raid and spec. You get the flasks, elixirs, food and potions to bring, how many of each, and what they cost at your prices.</p></div>
+<noscript><p class="early">This tool needs JavaScript turned on.</p></noscript>
+<div class="tool"><form class="panel" id="form" onsubmit="return false">
+<div class="fld wide"><label for="raid">Raid</label><select id="raid"></select></div>
+<div class="fld"><label for="cls">Class</label><select id="cls"></select></div><div class="fld"><label for="spec">Spec</label><select id="spec"></select></div>
+<div class="fld "><span class="lb" id="l-h">Raid length</span><div class="step" role="group" aria-labelledby="l-h"><button type="button" data-s="h" data-v="-1" aria-label="Less">−</button><output id="o-h"></output><button type="button" data-s="h" data-v="1" aria-label="More">+</button></div></div><div class="fld "><span class="lb" id="l-p">Boss pulls</span><div class="step" role="group" aria-labelledby="l-p"><button type="button" data-s="p" data-v="-1" aria-label="Less">−</button><output id="o-p"></output><button type="button" data-s="p" data-v="1" aria-label="More">+</button></div></div><div class="fld wide"><span class="lb" id="l-d">Times you die</span><div class="step" role="group" aria-labelledby="l-d"><button type="button" data-s="d" data-v="-1" aria-label="Less">−</button><output id="o-d"></output><button type="button" data-s="d" data-v="1" aria-label="More">+</button></div><small>Starting numbers are our guesses. Set your own.</small></div>
+<div class="fld wide" id="wbox"><span class="lb">Weapons to sharpen</span><div class="pick" id="weap"><button type="button" value="1">One</button><button type="button" value="2">Two</button></div></div>
+<div class="fld wide"><span class="lb">Protection potion before a pull</span><div class="pick" id="prot"></div><small id="prnote"></small></div>
+<div class="wide" id="qbox"><div class="fld "><span class="lb" id="l-q">Pulls you drink it on</span><div class="step" role="group" aria-labelledby="l-q"><button type="button" data-s="q" data-v="-1" aria-label="Less">−</button><output id="o-q"></output><button type="button" data-s="q" data-v="1" aria-label="More">+</button></div><small>It blocks your next potion for 2 minutes.</small></div></div></form>
+<div><div class="sum"><div><h2 id="title"></h2><p id="left" aria-live="polite"></p></div><div class="cost" id="cost"></div></div>
+<div class="acts"><button type="button" class="btn" id="copy">Copy shopping list</button><button type="button" class="btn line" id="share">Copy link for your raid</button><button type="button" class="btn line" id="reset">Start over</button></div>
+<p class="hint" id="said" role="status">Type prices from your auction house, such as 1g 20s. They are saved in this browser.</p><textarea class="tin" id="manual" rows="6" aria-label="Text to copy" hidden></textarea>
+<div id="list"></div></div></div>
+<section><h2>How the list is counted</h2><ul class="li"><li>Flasks last 2 hours, elixirs 1 hour, stones, oils and Firewater 30 minutes, and food 15 minutes. The list covers the whole raid length.</li><li>Flasks, stones and oils stay on when you die. Elixirs and food do not, so each death adds one of each.</li><li>Elixirs stack when they raise different stats. The kits never pair two that raise the same main stat, and use only one elixir with 2% crit.</li><li>You get one combat potion per boss pull. Healing potions are set at 5.</li><li>World buffs do not work inside raids, so they are left out.</li></ul></section>
+<section><h2>Before you spend gold</h2><ul class="li"><li>Below the hit cap, swap Natural Aggression for <a href="https://www.wowhead.com/forever/item=274273">Flask of Natural Accuracy</a>. It gives 2% hit in place of 2% crit in Hyjal Summit and Barrow Deeps.</li><li>With a mage or priest in the raid, part of an Intellect or Spirit elixir may be lost to their buffs. We have not confirmed what stays.</li><li>Rogues: guides disagree on whether a sharpening stone and a poison can sit on the same weapon. Test one stone before you buy a stack.</li><li>One Blasted Lands quest buff, such as R.O.I.D.S. or Ground Scorpok Assay, stacks with everything here. You farm those, so they are not on the list.</li></ul>
+<p class="early"><b>This is an early version, checked December 31, 2026.</b> The kits come from published Forever guides, not our own testing. If something is wrong, <a href="https://discord.gg/Hj6aRpqEvM">tell us in Discord</a> and we will fix it.</p></section>
+<section><h2>Sources</h2><ul class="li"><li><a href="https://www.wowhead.com/forever/guide/consumables-elixirs-stacking-overview-guide">Wowhead: item tooltips and stacking guide</a></li><li><a href="https://conquestcapped.com/guides/wow-forever/raid-consumables/">Conquest Capped: raid consumables by role</a></li><li><a href="https://www.hardcorehelper.com/forever/guides/wow-forever-raid-consumables-by-class">Hardcore Helper: raid consumables by class</a></li><li><a href="https://warcraftmaps.com/raids/consumables">Warcraft Maps: consumables and stacking</a></li></ul></section></div></main><footer class="foot"><p>RazTech Renegades tools for World of Warcraft: Forever. Fan made, not affiliated with Blizzard Entertainment.</p><p><a href="https://raztech.online">raztech.online</a></p></footer><script>{
+// n name, w what it does, t minutes it lasts, k kind (flask, elixir, food, weapon, potion), c charges per item
+const I={
+13510:{n:'Flask of the Titans',w:'1,200 health',t:120,k:'flask'},
+13512:{n:'Flask of Supreme Power',w:'150 spell damage',t:120,k:'flask'},
+13511:{n:'Flask of Distilled Wisdom',w:'2,000 mana',t:120,k:'flask'},
+274273:{n:'Flask of Natural Accuracy',w:'30 Stamina, and 2% hit in the Hyjal raids',t:120,k:'flask'},
+274274:{n:'Flask of Natural Aggression',w:'30 Stamina, and 2% crit in the Hyjal raids',t:120,k:'flask'},
+13452:{n:'Elixir of the Mongoose',w:'25 Agility and 2% crit',t:60},
+9206:{n:'Elixir of Greater Strength',w:'25 Strength',t:60},
+9187:{n:'Elixir of Greater Agility',w:'25 Agility',t:60},
+250351:{n:'Elixir of the Grizzly',w:'25 Strength and 2% crit',t:60},
+250329:{n:'Elixir of the Phalanx',w:'400 health and 500 armor',t:60},
+13453:{n:'Elixir of Brute Force',w:'18 Strength and 18 Stamina',t:60},
+250328:{n:'Elixir of Cunning',w:'25 Agility and 25 Intellect',t:60},
+250337:{n:'Elixir of the Owl',w:'25 Intellect and 2% crit',t:60},
+250338:{n:'Elixir of Sages',w:'25 Spirit and 2% crit',t:60},
+250333:{n:"Greater Cleric's Elixir",w:'40 healing',t:60},
+250341:{n:'Greater Mageblood Elixir',w:'20 mana every 5 seconds',t:60},
+13454:{n:'Greater Arcane Elixir',w:'35 spell damage',t:60},
+9264:{n:'Elixir of Shadow Power',w:'40 Shadow damage',t:60},
+250343:{n:'Elixir of Nature Power',w:'40 Nature damage',t:60},
+21546:{n:'Elixir of Holy Power',w:'40 Holy damage',t:60},
+17708:{n:'Elixir of Frost Power',w:'15 Frost damage',t:60},
+6373:{n:'Elixir of Fire Power',w:'10 Fire damage',t:60},
+246948:{n:'Distilled Firewater',w:'35 melee attack power',t:30},
+250071:{n:'Steaming Stag Steak',w:'20 Strength',t:15},
+250072:{n:'Swiftstrike Steak',w:'20 Agility',t:15},
+250068:{n:'Savory Turtle Stew',w:'20 Stamina',t:15},
+13935:{n:'Baked Salmon',w:'28 spell damage',t:15},
+249870:{n:"Sage's Tea",w:'44 healing',t:15},
+21151:{n:'Rumsey Rum Black Label',w:'15 Stamina, on top of your food',t:15},
+18262:{n:'Elemental Sharpening Stone',w:'2% melee crit',t:30,k:'weapon'},
+12643:{n:'Dense Weightstone',w:'8 damage per hit, for maces and staves',t:30,k:'weapon'},
+12404:{n:'Dense Sharpening Stone',w:'8 damage per hit, for blades and axes',t:30,k:'weapon'},
+20750:{n:'Wizard Oil',w:'24 spell damage and healing, 5 uses each',t:30,k:'weapon',c:5},
+20747:{n:'Lesser Mana Oil',w:'10 mana every 5 seconds and 20 healing, 5 uses each',t:30,k:'weapon',c:5},
+13442:{n:'Mighty Rage Potion',w:'Rage and 60 Strength for 20 seconds',k:'potion'},
+250943:{n:'Major Frenzy Potion',w:'80 attack power for 30 seconds',k:'potion'},
+250937:{n:'Major Spellblasting Potion',w:'47 spell damage for 30 seconds',k:'potion'},
+13444:{n:'Major Mana Potion',w:'1,350 to 2,250 mana',k:'potion'},
+13455:{n:'Greater Stoneshield Potion',w:'2,000 armor for 2 minutes',k:'potion'},
+13446:{n:'Major Healing Potion',w:'1,313 to 2,188 health',k:'potion'},
+13456:{n:'Greater Frost Protection Potion',w:'Absorbs 1,950 to 3,250 Frost damage',k:'potion'},
+13457:{n:'Greater Fire Protection Potion',w:'Absorbs 1,950 to 3,250 Fire damage',k:'potion'},
+13458:{n:'Greater Nature Protection Potion',w:'Absorbs 1,950 to 3,250 Nature damage',k:'potion'},
+13459:{n:'Greater Shadow Protection Potion',w:'Absorbs 1,950 to 3,250 Shadow damage',k:'potion'},
+13461:{n:'Greater Arcane Protection Potion',w:'Absorbs 1,950 to 3,250 Arcane damage',k:'potion'}};
+// Kits. f flask, h flask in the Hyjal raids if different, i the rest, x optional extras, d weapons to coat (melee can change it)
+const A=274274,H=274273,T=13510,S=13512,W=13511,RUM=21151,MB=250341,MANA=13444,HP=13446;
+const cast=(...e)=>({f:S,i:[13454,...e,13935,20750,250937]}),heal=o=>({f:W,i:[250333,MB,o,249870,20747,MANA],x:[RUM,HP]});
+const rog={f:T,h:H,i:[13452,9206,246948,250072,18262,250943],x:[RUM,HP],d:2},war=d=>({f:T,h:A,i:[250351,9187,246948,250071,18262,13442],x:[RUM,HP],d});
+const hun={f:T,h:A,i:[13452,MB,250072,250943],x:[RUM,HP]},hyb=(x,d)=>({f:S,i:[250351,13454,246948,250071,18262,250943],x:[...x,RUM,HP],d});
+const K={
+Druid:{Balance:{...cast(250343,250337),x:[MB,RUM,HP]},'Feral (cat)':{...rog,d:0},'Feral (bear)':{f:T,i:[250329,13453,13452,250068,RUM,12643,13455],x:[HP]},Restoration:heal(250338)},
+Hunter:{'Beast Mastery':hun,Marksmanship:hun,'Survival (melee)':{f:T,h:A,i:[13452,9206,246948,250072,18262,250943],x:[MB,RUM,HP],d:1}},
+Mage:{Arcane:{...cast(250337,MB),x:[RUM,HP]},Fire:{...cast(250337,6373),x:[MB,RUM,HP]},Frost:{...cast(250337,17708),x:[MB,RUM,HP]}},
+Paladin:{Holy:heal(250337),Protection:{f:T,i:[250329,13454,21546,13935,RUM,20750,13455],x:[HP]},Retribution:hyb([21546,250328],1)},
+Priest:{Discipline:heal(250337),Holy:heal(250338),Shadow:{...cast(9264,250337),x:[MB,RUM,HP]},Smite:{...cast(21546,250337),x:[MB,RUM,HP]}},
+Rogue:{Assassination:rog,Combat:rog,Subtlety:rog},
+Shaman:{Elemental:{...cast(250343,250337),x:[MB,RUM,HP]},Enhancement:hyb([250328],2),Restoration:heal(250337)},
+Warlock:{Affliction:{...cast(9264,250337),x:[MB,RUM,HP]},Demonology:{...cast(9264,250337),x:[MB,RUM,HP]},Destruction:{...cast(9264,250337),x:[MB,RUM,HP]}},
+Warrior:{Arms:war(1),Fury:war(2),Protection:{f:T,i:[250329,13453,13452,250068,RUM,12404,13455],x:[HP]}}};
+const R={onyxia:{n:"Onyxia's Lair",h:2,p:3,d:2,pr:13457,t:'Fire is the one to bring here. The natural flasks lose their 2% bonus in this raid, so the list uses other flasks.'},
+barrow:{n:'Barrow Deeps',h:3,p:14,d:4,pr:0,t:'Damage types change from boss to boss here, so there is no single best pick.'},
+hyjal:{n:'Hyjal Summit',h:3,p:18,d:5,pr:0,t:'Nature comes up most often here. Other bosses use Fire, Arcane, Frost or Shadow.'}};
+const P={0:'None',13457:'Fire',13458:'Nature',13461:'Arcane',13459:'Shadow',13456:'Frost'};
+const $=i=>document.getElementById(i),get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const obj=v=>v&&typeof v=='object'&&!Array.isArray(v)?v:{};
+const LIM={h:[.5,8,.5],p:[1,60,1],d:[0,40,1],q:[1,60,1]};
+const fix=(k,v)=>{const [a,b,s]=LIM[k];v=Math.round(+v/s)*s;return Math.min(b,Math.max(a,v))};
+let s={raid:'hyjal',cls:'Warrior',spec:'Fury',w:0,...obj(get('rz-raid-consumes',{}))},have=obj(get('rz-raid-bags',{})),tick=obj(get('rz-raid-ticks',{}));
+const setRaid=r=>{s.raid=r;s.h=R[r].h;s.p=R[r].p;s.d=R[r].d;s.pr=R[r].pr;s.q=R[r].p};
+const prices=()=>obj(get('rz-prices',{}));
+// A shared link carries the raid plan and never the class, so each player keeps their own
+const u=new URLSearchParams(location.search);
+if(Object.hasOwn(R,u.get('raid')??'')){setRaid(u.get('raid'));for(const k in LIM)if(u.has(k)&&isFinite(u.get(k)))s[k]=fix(k,u.get(k));if(Object.hasOwn(P,u.get('pr')??''))s.pr=+u.get('pr')}
+if(!Object.hasOwn(R,s.raid)||s.h==null)setRaid(Object.hasOwn(R,s.raid)?s.raid:'hyjal');
+for(const k in LIM)s[k]=isFinite(s[k])?fix(k,s[k]):fix(k,R[s.raid][k]??R[s.raid].p);
+s.q=Math.min(s.q,s.p);if(!Object.hasOwn(P,s.pr))s.pr=0;if(!Object.hasOwn(K,s.cls))s.cls='Warrior';if(!Object.hasOwn(K[s.cls],s.spec))s.spec=Object.keys(K[s.cls])[0];
+const kit=()=>K[s.cls][s.spec],arms=()=>kit().d?(s.w||kit().d):1;
+const need=id=>{const i=I[id];
+ if(id==s.pr)return Math.min(s.q,s.p);
+ if(id==HP)return 5;
+ if(i.k=='potion')return Math.min(s.p,Math.floor(s.h*30));
+ const n=Math.ceil(s.h*60/i.t);
+ if(i.k=='flask')return n;
+ if(i.k=='weapon')return Math.ceil(n*arms()/(i.c||1));
+ return n+s.d};
+const parse=t=>{t=t.trim().toLowerCase().replace(/,/g,'.');if(!t)return null;if(/^\d*\.?\d+$/.test(t))return Math.round(t*1e4);
+ const m=t.match(/^(?:(\d*\.?\d+)\s*g)?\s*(?:(\d+)\s*s)?\s*(?:(\d+)\s*c)?$/);return m&&m[0]?Math.round((m[1]||0)*1e4+(m[2]||0)*100+ +(m[3]||0)):NaN};
+const money=c=>{const g=Math.floor(c/1e4),v=Math.floor(c%1e4/100),r=c%100;return [g&&g.toLocaleString('en-US')+'g',v&&v+'s',r&&r+'c'].filter(Boolean).join(' ')||'0c'};
+const groups=()=>{const k=kit(),fl=s.raid!='onyxia'&&k.h?k.h:k.f,all=[fl,...k.i],keep=id=>['flask','weapon'].includes(I[id].k);
+ return [['Kept when you die','Dying does not use these up.',all.filter(keep)],
+ ['Gone when you die',`Includes one spare of each for every death you expect.`,all.filter(id=>!keep(id)&&I[id].k!='potion')],
+ ['Potions','All potions share one 2 minute cooldown.',[...(+s.pr?[+s.pr]:[]),...all.filter(id=>I[id].k=='potion')]],
+ ['Nice to have','Not in the total until you tick them.',k.x||[],1]]};
+const on=(id,x)=>tick[s.cls+s.spec+id]??!x;
+const list=()=>groups().flatMap(([,,a,x])=>a.map(id=>({id,on:on(id,x),need:need(id),buy:Math.max(0,need(id)-(have[id]||0))})));
+function totals(){const pr=prices(),l=list().filter(r=>r.on&&r.buy);let sum=0,miss=0;for(const r of l)isFinite(pr[r.id])&&pr[r.id]!==null?sum+=pr[r.id]*r.buy:miss++;
+ $('cost').textContent=l.length&&miss==l.length?'No prices yet':money(sum);
+ $('left').textContent=!l.length?'Your bags already cover this list.':miss?`${miss} of ${l.length} items to buy still need a price.`:`Covers all ${l.length} items you need to buy.`;
+ for(const r of list()){const e=$('c'+r.id),p=pr[r.id];if(e){const t=!r.buy?'Have it':isFinite(p)&&p!==null?money(p*r.buy):'';e.lastChild.textContent=t||'–';e.classList.toggle('none',!t)}}}
+function draw(){const pr=prices(),k=kit();put('rz-raid-consumes',s);
+ $('raid').value=s.raid;$('cls').value=s.cls;$('spec').innerHTML=Object.keys(K[s.cls]).map(x=>`<option>${x}</option>`).join('');$('spec').value=s.spec;
+ for(const x of ['h','p','d','q'])$('o-'+x).textContent=x=='h'?(s.h==.5?'30 min':s.h+(s.h==1?' hour':' hours')):s[x];
+ for(const b of $('prot').children)b.setAttribute('aria-pressed',b.value==s.pr);$('prnote').textContent=R[s.raid].t;$('qbox').hidden=!+s.pr;
+ $('wbox').hidden=!k.d;for(const b of $('weap').children)b.setAttribute('aria-pressed',b.value==arms());
+ $('title').textContent=`${s.spec} ${s.cls}, ${R[s.raid].n}`;
+ $('list').innerHTML='<div class="row cols" aria-hidden="true"><span></span><span>Item</span><span>Bring</span><span>In bags</span><span>Price each</span><span>Cost</span></div>'+groups().filter(g=>g[2].length).map(([t,d,a,x])=>`<section class="rows" style="margin-top:${x||t!='Kept when you die'?28:0}px"><h3>${t}</h3><p>${d}</p>`+a.map(id=>{const i=I[id],o=on(id,x),p=pr[id];
+ return `<div class="row${o?'':' off'}"><input type="checkbox" id="t${id}" data-t="${id}" aria-label="Include ${i.n}"${o?' checked':''}><div class="what"><a href="https://www.wowhead.com/forever/item=${id}" target="_blank" rel="noopener">${i.n}</a><span>${i.w}${i.t?`. Lasts ${i.t<60?i.t+' minutes':i.t/60+(i.t>60?' hours':' hour')}`:''}</span></div><div class="num need"><i>Bring</i>${need(id)}</div><label><i>In bags</i><span class="vh">${i.n} in bags</span><input class="tin" id="b${id}" data-b="${id}" inputmode="numeric" placeholder="0" value="${+have[id]||''}"></label><label><i>Price each</i><span class="vh">${i.n} price each</span><input class="tin" id="p${id}" data-p="${id}" placeholder="1g 20s" autocomplete="off" value="${isFinite(p)&&p!==null?money(+p):''}"></label><div class="num cost" id="c${id}"><i>Cost</i><b></b></div></div>`}).join('')+'</section>').join('');
+ totals()}
+$('raid').innerHTML=Object.entries(R).map(([k,r])=>`<option value="${k}">${r.n}</option>`).join('');$('cls').innerHTML=Object.keys(K).map(c=>`<option>${c}</option>`).join('');
+$('prot').innerHTML=[0,13457,13458,13461,13459,13456].map(v=>[v,P[v]]).map(([v,n])=>`<button type="button" value="${v}">${n}</button>`).join('');
+$('raid').onchange=e=>{setRaid(e.target.value);draw()};$('cls').onchange=e=>{s.cls=e.target.value;s.spec=Object.keys(K[s.cls])[0];s.w=0;draw()};$('spec').onchange=e=>{s.spec=e.target.value;s.w=0;draw()};
+$('prot').onclick=e=>{if(e.target.value){s.pr=+e.target.value==s.pr?0:+e.target.value;draw()}};$('weap').onclick=e=>{if(e.target.value){s.w=+e.target.value;draw()}};
+$('form').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;const k=b.dataset.s,o=s.p;s[k]=fix(k,s[k]+LIM[k][2]*b.dataset.v);if(k=='p'&&(s.q==o||s.q>s.p))s.q=s.p;if(k=='q')s.q=Math.min(s.q,s.p);draw()});
+$('list').addEventListener('input',e=>{const d=e.target.dataset;
+ if(d.b){const v=Math.max(0,Math.floor(+e.target.value)||0);if(v)have[d.b]=v;else delete have[d.b];put('rz-raid-bags',have);totals()}
+ if(d.p){const v=parse(e.target.value),pr=prices();e.target.setAttribute('aria-invalid',Number.isNaN(v));e.target.style.borderColor=Number.isNaN(v)?'#e0785a':'';if(v)pr[d.p]=v;else delete pr[d.p];put('rz-prices',pr);totals()}});
+$('list').addEventListener('change',e=>{const d=e.target.dataset;if(d.t){tick[s.cls+s.spec+d.t]=e.target.checked;put('rz-raid-ticks',tick);draw();$('t'+d.t).focus()}
+ if(d.p){const v=parse(e.target.value);if(v)e.target.value=money(v)}});
+const copy=async(t,ok)=>{try{await navigator.clipboard.writeText(t);$('said').textContent=ok;$('manual').hidden=true}catch{$('said').textContent='Copying is blocked here. Select the text below instead.';$('manual').hidden=false;$('manual').value=t;$('manual').select()}};
+$('copy').onclick=()=>{const l=list().filter(r=>r.on&&r.buy);copy(`${s.spec} ${s.cls}, ${R[s.raid].n}\n`+(l.map(r=>`${r.buy}x ${I[r.id].n}`).join('\n')||'Nothing to buy'),'Shopping list copied.')};
+$('share').onclick=()=>{const q=new URLSearchParams({raid:s.raid,h:s.h,p:s.p,d:s.d,pr:s.pr,...(+s.pr?{q:s.q}:{})});copy(`https://guides.raztech.online/tools/raid-consumes/?${q}`,'Raid link copied. It carries the raid plan, and each player picks their own class.')};
+$('reset').onclick=()=>{for(const k of Object.keys(tick))delete tick[k];have={};put('rz-raid-ticks',tick);put('rz-raid-bags',have);setRaid(s.raid);s.w=0;draw();$('said').textContent='Raid plan, ticks and bags cleared. Your prices are kept.'};
+draw();
+}
+</script></body></html>
