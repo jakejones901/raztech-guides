@@ -1,0 +1,108 @@
+# RazTech Renegades guides
+
+> Free guides for World of Warcraft: Forever, made by players: pre-raid gear for 40 builds, leveling, professions, dungeons, raids and two calculators. Fan made, not affiliated with Blizzard Entertainment.
+
+- Everything linked here is free to read without an account.
+- Raid gear lists, profession specializations and high-level recipe lists are for members. Membership is free: https://guides.raztech.online/join/
+- Gear rankings come from the MythicSim pre-raid list, which is provisional. Each page gives the date it was read.
+- The leveling, profession, dungeon and raid guides are early versions built from published sources. Each says what is not confirmed in game yet.
+- Community and contact: https://raztech.online/ and https://discord.gg/Hj6aRpqEvM
+
+## Class gear, before raiding
+- [Balance Druid pre-raid BiS gear](https://guides.raztech.online/balance-druid/)
+- [Feral Bear Druid pre-raid BiS gear](https://guides.raztech.online/feral-bear-druid/)
+- [Feral Druid pre-raid BiS gear](https://guides.raztech.online/feral-druid/)
+- [Resto Druid pre-raid BiS gear](https://guides.raztech.online/resto-druid/)
+- [Beast Mastery Hunter (Turret) pre-raid BiS gear](https://guides.raztech.online/beast-mastery-hunter-turret/)
+- [Beast Mastery Hunter (Weave) pre-raid BiS gear](https://guides.raztech.online/beast-mastery-hunter-weave/)
+- [Marksmanship Hunter (Turret) pre-raid BiS gear](https://guides.raztech.online/marksmanship-hunter-turret/)
+- [Marksmanship Hunter (Weave) pre-raid BiS gear](https://guides.raztech.online/marksmanship-hunter-weave/)
+- [Survival Hunter (Melee) pre-raid BiS gear](https://guides.raztech.online/survival-hunter-melee/)
+- [Survival Hunter (Weave) pre-raid BiS gear](https://guides.raztech.online/survival-hunter-weave/)
+- [Arcane Mage pre-raid BiS gear](https://guides.raztech.online/arcane-mage/)
+- [Fire Mage pre-raid BiS gear](https://guides.raztech.online/fire-mage/)
+- [Frost Mage pre-raid BiS gear](https://guides.raztech.online/frost-mage/)
+- [Frostfire Mage pre-raid BiS gear](https://guides.raztech.online/frostfire-mage/)
+- [Holy Paladin pre-raid BiS gear](https://guides.raztech.online/holy-paladin/)
+- [Holy-Prot Paladin pre-raid BiS gear](https://guides.raztech.online/holy-prot-paladin/)
+- [Protection Paladin pre-raid BiS gear](https://guides.raztech.online/protection-paladin/)
+- [Ret-Prot Paladin pre-raid BiS gear](https://guides.raztech.online/ret-prot-paladin/)
+- [Retribution Paladin pre-raid BiS gear](https://guides.raztech.online/retribution-paladin/)
+- [Shockadin Paladin pre-raid BiS gear](https://guides.raztech.online/shockadin-paladin/)
+- [Discipline Priest pre-raid BiS gear](https://guides.raztech.online/discipline-priest/)
+- [Holy Priest pre-raid BiS gear](https://guides.raztech.online/holy-priest/)
+- [Shadow Priest pre-raid BiS gear](https://guides.raztech.online/shadow-priest/)
+- [Smite Priest pre-raid BiS gear](https://guides.raztech.online/smite-priest/)
+- [Assassination Rogue pre-raid BiS gear](https://guides.raztech.online/assassination-rogue/)
+- [Combat Rogue pre-raid BiS gear](https://guides.raztech.online/combat-rogue/)
+- [Subtlety Rogue pre-raid BiS gear](https://guides.raztech.online/subtlety-rogue/)
+- [Elehance Shaman pre-raid BiS gear](https://guides.raztech.online/elehance-shaman/)
+- [Elemental Shaman pre-raid BiS gear](https://guides.raztech.online/elemental-shaman/)
+- [Enhancement Shaman pre-raid BiS gear](https://guides.raztech.online/enhancement-shaman/)
+- [Resto Shaman pre-raid BiS gear](https://guides.raztech.online/resto-shaman/)
+- [Affliction Warlock pre-raid BiS gear](https://guides.raztech.online/affliction-warlock/)
+- [Demonology Warlock pre-raid BiS gear](https://guides.raztech.online/demonology-warlock/)
+- [Demonology Warlock (Fire) pre-raid BiS gear](https://guides.raztech.online/demonology-warlock-fire/)
+- [Destruction Warlock pre-raid BiS gear](https://guides.raztech.online/destruction-warlock/)
+- [Destruction Warlock (Fire) pre-raid BiS gear](https://guides.raztech.online/destruction-warlock-fire/)
+- [Arms Warrior pre-raid BiS gear](https://guides.raztech.online/arms-warrior/)
+- [Fury Warrior pre-raid BiS gear](https://guides.raztech.online/fury-warrior/)
+- [Fury-Prot Warrior pre-raid BiS gear](https://guides.raztech.online/fury-prot-warrior/)
+- [Protection Warrior pre-raid BiS gear](https://guides.raztech.online/protection-warrior/)
+
+## Leveling
+- [Leveling 1 to 60, Alliance and Horde](https://guides.raztech.online/leveling/)
+
+## Professions, 1 to 300
+- [Alchemy](https://guides.raztech.online/professions/alchemy/)
+- [Blacksmithing](https://guides.raztech.online/professions/blacksmithing/)
+- [Cooking](https://guides.raztech.online/professions/cooking/)
+- [Enchanting](https://guides.raztech.online/professions/enchanting/)
+- [Engineering](https://guides.raztech.online/professions/engineering/)
+- [First Aid](https://guides.raztech.online/professions/first-aid/)
+- [Fishing](https://guides.raztech.online/professions/fishing/)
+- [Herbalism](https://guides.raztech.online/professions/herbalism/)
+- [Leatherworking](https://guides.raztech.online/professions/leatherworking/)
+- [Mining](https://guides.raztech.online/professions/mining/)
+- [Skinning](https://guides.raztech.online/professions/skinning/)
+- [Tailoring](https://guides.raztech.online/professions/tailoring/)
+
+## Dungeons
+- [Alcaz Prison](https://guides.raztech.online/dungeons/alcaz-prison/)
+- [Blackfathom Deeps](https://guides.raztech.online/dungeons/blackfathom-deeps/)
+- [Blackmaw Hold](https://guides.raztech.online/dungeons/blackmaw-hold/)
+- [Blackrock Depths](https://guides.raztech.online/dungeons/blackrock-depths/)
+- [City of Dalaran](https://guides.raztech.online/dungeons/city-of-dalaran/)
+- [The Deadmines](https://guides.raztech.online/dungeons/deadmines/)
+- [Dire Maul](https://guides.raztech.online/dungeons/dire-maul/)
+- [The Drowned City](https://guides.raztech.online/dungeons/drowned-city/)
+- [Excavation Site](https://guides.raztech.online/dungeons/excavation-site/)
+- [Gnomeregan](https://guides.raztech.online/dungeons/gnomeregan/)
+- [Hall of Thanes](https://guides.raztech.online/dungeons/hall-of-thanes/)
+- [Krol'dok Stronghold](https://guides.raztech.online/dungeons/kroldok-stronghold/)
+- [Lower Blackrock Spire](https://guides.raztech.online/dungeons/lower-blackrock-spire/)
+- [Maraudon](https://guides.raztech.online/dungeons/maraudon/)
+- [Ragefire Chasm](https://guides.raztech.online/dungeons/ragefire-chasm/)
+- [Razorfen Downs](https://guides.raztech.online/dungeons/razorfen-downs/)
+- [Razorfen Kraul](https://guides.raztech.online/dungeons/razorfen-kraul/)
+- [Ruins of Lordaeron](https://guides.raztech.online/dungeons/ruins-of-lordaeron/)
+- [Scarlet Monastery](https://guides.raztech.online/dungeons/scarlet-monastery/)
+- [Scholomance](https://guides.raztech.online/dungeons/scholomance/)
+- [Shadowfang Keep](https://guides.raztech.online/dungeons/shadowfang-keep/)
+- [Shaper's Terrace](https://guides.raztech.online/dungeons/shapers-terrace/)
+- [The Stockade](https://guides.raztech.online/dungeons/stockade/)
+- [Stratholme](https://guides.raztech.online/dungeons/stratholme/)
+- [Sunken Temple](https://guides.raztech.online/dungeons/sunken-temple/)
+- [Uldaman](https://guides.raztech.online/dungeons/uldaman/)
+- [Upper Blackrock Spire](https://guides.raztech.online/dungeons/upper-blackrock-spire/)
+- [Wailing Caverns](https://guides.raztech.online/dungeons/wailing-caverns/)
+- [Zul'Farrak](https://guides.raztech.online/dungeons/zulfarrak/)
+
+## Raids
+- [Barrow Deeps](https://guides.raztech.online/raids/barrow-deeps/)
+- [Hyjal Summit](https://guides.raztech.online/raids/hyjal-summit/)
+- [Onyxia's Lair](https://guides.raztech.online/raids/onyxias-lair/)
+
+## Tools
+- [Raid consumables calculator](https://guides.raztech.online/tools/raid-consumes/)
+- [Leveling consumables by level and class](https://guides.raztech.online/tools/leveling-consumes/)
